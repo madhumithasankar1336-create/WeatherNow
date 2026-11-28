@@ -1,0 +1,247 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>WeatherNow | Smart Weather Dashboard</title>
+    <meta name="description"
+        content="WeatherNow - Your personal city weather dashboard with current weather and 7-day forecast.">
+    <meta name="keywords"
+        content="WeatherNow, Weather Dashboard, Weather Forecast, City Weather">
+    <meta name="author" content="WeatherNow Developer">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Outfit:wght@400;500;600;700;800&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="app-container">
+        <aside class="sidebar">
+            <div class="logo-section">
+              <div class="logo-icon">
+                    <span>☀️</span>
+                </div>
+                <div class="logo-text">
+                    <h2>WeatherNow</h2>
+                    <p>Weather Dashboard</p>
+                </div>
+            </div>
+            <nav class="sidebar-nav">
+                <p class="nav-heading">MENU</p>
+                <a href="#home" class="nav-link active">
+                    <span class="nav-icon">⌂</span>
+                    <span>Dashboard</span>
+                </a>
+                <a href="#current-weather" class="nav-link">
+                    <span class="nav-icon">☀</span>
+                    <span>Current Weather</span>
+                </a>
+                <a href="#forecast" class="nav-link">
+                    <span class="nav-icon">▦</span>
+                    <span>7-Day Forecast</span>
+                </a>
+                <a href="#highlights" class="nav-link">
+                    <span class="nav-icon">✦</span>
+                    <span>Weather Highlights</span>
+                </a>
+            </nav>
+            <div class="sidebar-footer">
+                <div class="sidebar-footer-icon">
+                    🌤️
+                </div>
+                <h3>Stay Weather Ready!</h3>
+                <p>
+                    Check your city's weather before planning your day.
+                </p>
+            </div>
+        </aside>
+        <main class="main-content" id="home">
+            <header class="main-header">
+                <div class="header-text">
+                    <p class="welcome-text">
+                        WELCOME TO WEATHER NOW
+                    </p>
+                    <h1>Weather Dashboard</h1>
+                    <p class="header-description">
+                        Get the latest weather overview for your city.
+                    </p>
+                </div>
+                <div class="header-date">
+                    <span class="date-icon">📅</span>
+                    <div>
+                        <p>YOUR WEATHER</p>
+                        <h3>Daily Overview</h3>
+                    </div>
+                </div>
+            </header>  
+            <section class="search-section">
+                <div class="search-heading">
+                    <div>
+                        <h2>Search Your City</h2>
+                        <p>
+                            Discover the weather conditions in your city.
+                        </p>
+                    </div>
+                </div>
+                <form class="search-form" id="searchForm">
+                    <span class="search-icon">🔍</span>
+                    <input
+                        type="text"
+                        id="cityInput"
+                        placeholder="Enter city name (e.g. Chennai)"
+                        aria-label="Enter city name"
+                        autocomplete="off"
+                    >
+                    <button type="submit" id="searchButton">
+                        Search
+                        <span>→</span>
+                    </button>
+                </form>
+            </section>
+            <section class="current-weather-section"
+                id="current-weather">
+                <div class="section-heading">
+                    <div>
+                        <p class="section-subtitle">
+                            LIVE DASHBOARD PREVIEW
+                        </p>
+                        <h2>Current Weather</h2>
+                    </div>
+                    <span class="weather-status">
+                        ● Sample Weather
+                    </span>
+                </div>
+                <div class="current-weather-card">
+                    <div class="weather-card-content">
+                        <div class="weather-location">
+                            <span class="location-icon">📍</span>
+                            <h2 id="cityName">
+                                Chennai, India
+                            </h2>
+                        </div>
+                        <div class="temperature-section">
+                            <h1 class="current-temp">
+                                30° <span>C</span>
+                            </h1>
+                            <h3 class="weather-condition">
+                                Sunny Weather
+                            </h3>
+                            <div class="temperature-description">
+                                <p>
+                                    A bright and beautiful day!
+                                </p>
+                            </div>
+                        </div>
+                        <div class="weather-details">
+                            <div class="weather-detail-item">
+                                <span>🌡️</span>
+                                <p>Temperature</p>
+                                <h3>30°C</h3>
+                            </div>
+                            <div class="weather-detail-item">
+                                <span>🌤️</span>
+                                <p>Weather</p>
+                                <h3>Sunny</h3>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="main-weather-icon">
+                        <img
+                            src="assets/sunny.png"
+                            alt="Sunny weather"
+                            class="weather-icon"
+                            id="weatherIcon"
+                        >
+                    </div>
+                </div>
+            </section>
+            <section class="highlights-section" id="highlights">
+                <div class="section-heading">
+                    <div>
+                        <p class="section-subtitle">
+                            TODAY'S CONDITIONS
+                        </p>
+                        <h2>Weather Highlights</h2>
+                    </div>
+                </div>
+                <div class="weather-stats">
+                    <div class="stat-item">
+                        <div class="stat-icon wind-icon">
+                            💨
+                        </div>
+                        <div class="stat-info">
+                            <p>Wind Speed</p>
+                            <h3>12 km/h</h3>
+                        </div>
+                    </div>
+                    <div class="stat-item">
+                        <div class="stat-icon humidity-icon">
+                            💧
+                        </div>
+                        <div class="stat-info">
+                            <p>Humidity</p>
+                            <h3>65%</h3>
+                        </div>
+                    </div>
+                    <div class="stat-item">
+                        <div class="stat-icon visibility-icon">
+                            👁️
+                        </div>
+                        <div class="stat-info">
+                            <p>Visibility</p>
+                            <h3>10 km</h3>
+                        </div>
+                    </div>
+                </div>
+            </section>
+            <section class="forecast-section" id="forecast">
+                <div class="section-heading">
+                    <div>
+                        <p class="section-subtitle">
+                            PLAN YOUR WEEK
+                        </p>
+                        <h2>7-Day Weather Forecast</h2>
+                    </div>
+                    <span class="forecast-label">
+                        Weekly Forecast
+                    </span>
+                </div>
+                <!-- Forecast cards generated using JavaScript -->
+                <div class="forecast-container">
+                    <article class="forecast-card">
+                        <p class="forecast-day">MON</p>
+                        <img
+                            src="assets/sunny.png"
+                            alt="Sunny weather"
+                            class="forecast-icon"
+                        >
+                        <h3>31°</h3>
+                        <p class="min-temp">24°</p>
+                        <p class="forecast-condition">
+                            Sunny
+                        </p>
+                    </article>
+                </div>
+            </section>
+            <footer class="main-footer">
+                <div class="footer-brand">
+                    <span>☀️</span>
+                    <h3>WeatherNow</h3>
+                </div>
+                <p>
+                    Designed with ❤️ using HTML, CSS and JavaScript.
+                </p>
+                <p class="footer-copy">
+                    © 2026 WeatherNow. All Rights Reserved.
+                </p>
+                <p class="footer-note">
+                    Weather information shown is illustrative sample data.
+                </p>
+            </footer>
+        </main>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
